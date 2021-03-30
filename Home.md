@@ -26,11 +26,11 @@ As before, we will get everyone on board with the proper software and data for t
 Just click the launch/binder icon and enter a fully-functional UNIX working environment! When ready, click on the $_Terminal icon to start a terminal window. This is your work environment, as before 💻  
 
 
-## 1. Getting organized!
+## 1. Magic Lamp
 
 
 <details>
-<summary> Consolidating files according to data type in new directories </summary>
+<summary> Consolidaded package of HMM for metabolisms interest </summary>
 <br>
 Once in your home directory, change directories to /GCBS_data and list the files as follows: 
 <br><br>
