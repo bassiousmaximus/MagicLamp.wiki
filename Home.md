@@ -1,8 +1,8 @@
 # Welcome back to the GCBS 5086 Wikipage
 
 ## Business for today *April 1st, 2021*<br />
-1) Artificial Intelligence (AI)! <br />
-2) profile Hidden Markov Models <br />
+1) Artificial Intelligence (AI)! -ppt <br />
+2) Introduction to profile Hidden Markov Models -ppt <br />
 3) pHMMs: MagicLamp <br />
 4) Some useful tricks for the projects <br />
 5) Open project discussion time <br />
