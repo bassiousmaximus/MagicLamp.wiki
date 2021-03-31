@@ -98,7 +98,7 @@ Typing in **MagicLamp.py** lets us see the many "Genies" available to investigat
 
 Today, we will investigate Fe (FeGenie) and Light (Lucifer) cycling/activity potential in our MGs and Genomes as follows: <br />
 
-**Fe-cycling in MGs**<br />
+**I. Fe-cycling in MGs**<br />
 The following command will run FeGenie on our newly uploaded marine MGs: <br />
 
 ```{!}
