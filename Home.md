@@ -59,6 +59,7 @@ Before moving on, let's upload more data!:<br />
 I've made the following marine metagenomes public 🌊  🧬 :<br />
 
 Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df<br />
+Indian Ocean Water MG: https://figshare.com/s/c715be4e2afeaf2cbcff<br />
 Arabian Sea Sediment MG: https://figshare.com/s/4cc376b99a446857432d<br />
 Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe<br />
 Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17<br />
@@ -66,7 +67,7 @@ Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32<br />
 Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0<br />
 
 Next, we will upload the first two MGs to our binder and place them all in a single directory called MarineMGs as follows:<br />
-1) Rather than clicking on the hyperlink direclty, copy and paste the http for each one of the first three MGs (Arctic and Adriatic) to separate tabs in your current browser window. <br />
+1) Rather than clicking on the hyperlink direclty, copy and paste the http for each one of the first three MGs (Arctic and Indian) to separate tabs in your current browser window. <br />
 2) Download each file to your computer. <br />
 3) Upload these two files from your computer to your binder by using the "up arrow" icon the top left of the binder terminal..<br />
 4) Once all three files make it to you binder do as follows: <br />
