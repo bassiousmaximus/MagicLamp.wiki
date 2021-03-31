@@ -163,13 +163,14 @@ Genomes_Lucifer_out<br />
 MGs_FeGenie_out<br />
 MGs_Lucifer_out<br />
 
-Lets peak into Genomes_FeGenie_out: <br />
+Let's peek into Genomes_FeGenie_out: <br />
 
 ```{!}
 cd Genomes_FeGenie_out
 ls
 ```
 The hardcore stats behind every HMM result here are found in the HMM_results directory.<br />
+Have a look! <br />
 However, those results are a bit beyond the scope of this class... We will focus on the following summary.csv files: <br />
 
 FeGenie-geneSummary.csv<br />
