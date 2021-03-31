@@ -37,107 +37,18 @@ Once in MagicLamp, let' start by having a look around the home directory:
 
 ```{!, cache=TRUE}
 ls
-
-
 ```
 
 Here we see two other directories labeled MagicCave and test_dataset <br />
+
 Take a minute to explore those two directories and let's talk about what we find there... <br />
-Play around with the cd, cd .., ls, and ls -lht commands !<br />
+Play around with the cd, cd .., ls, and ls -lht commands! For example: <br />
 
 ```{!}
 cd /home/jovyan/MagicCave
 cd
 cd /home/jovyan/test_dataset
 ```
-
-For now let's ignore the executables (programs) and change directories into the KEGGdecoData directory and list the contents as follows: <br />
-
-```{!}
-cd KEGGdecoData/
-ls
-```
-Here, we see a total of 15 files. Side note: You can explicitly count the items in a directory using the code below!: <br />
-This command uses a "pipe", ie: combines two commands: ls = list stuff [and then "|"] wc -  =  count the lines. <br />
-
-```{!}
-ls | wc -l
-```
-Anyhow, here we see the following: **15 files that either end with .txt, .faa, or .fasta** <br />
-
-FYI: .faa, .fa, .fasta are common extension for the FASTA file type (we've seen this before!) <br />
-
-FASTA means that a line contains ">" followed by a "name" followed by a return and a second line contains the sequence of nucleotides or proteins! <br />
-
-.fasta [also often written with an .fa extension (as opposed to .faa)] files contain nucleic acid sequences.<br />
-
-.faa files contain amino acid sequences. <br />
-
-Examples:<br />
-.fasta or .fa file:<br />
-
-&gt; Seq1<br />
-ATGCCCCAAT<br />
-&gt; Seq2<br />
-GGGCCTAAA<br />
-
-Have a look at one file of each fasta extension type:<br />
-
-
-```{!}
-head Alpha_MAG_56.fasta
-head ArabianSea_subMG.faa
-```
-
-**Bonus**: Look at the top lines of all .faa files using a wild card!:<br />
-
-```{!}
-head *.faa
-```
-Don't forget to clear your screen as needed:<br />
-
-```{!}
-clear
-```
-
-Also, if you decide to view with "less", pressing the "q" key will get you out of viewer mode! <br />
-
-# Making new directories
-Make the following new directories (mkdir command): 
-
-```{!}
-mkdir MAGs
-mkdir Ocean_MGs
-mkdir Gut_MGs
-mkdir Sponge_MG_MT
-```
-Next we will <br />
-i) move Alpha_MAG_56.fasta (a metagenome assembled genome!) into the MAGs direcotry <br />
-ii) move all ocean files and metagenomes to the Ocean_MGs directory <br />
-iii) move all Gut files and metagenomes to the Gut_MGs directory <br />
-and finally,<br />
-iv) move all Sponge files, metagenome and metatrascriptome to the Sponge_MG_MT directory<br />
-as follows: <br />
-
-```{!}
-mv Alpha_MAG_56.fasta MAGs
-mv *Sea* Ocean_MGs
-mv Pacific* Ocean_MGs
-mv SpongeM* Sponge_MG_MT
-mv *GutM* Gut_MGs
-```
-
-Now check that there are no "lost files" in the directory... they should all be in a folder:<br />
-
-```{!}
-ls
-```
-**Bonus BASH points**: list all files within all directories simultaneously: <br />
-
-```{!}
-ls ./*
-```
- <br />
 
 # Important points here!: <br />
 
