@@ -117,7 +117,23 @@ These are not genomes, they are metagenomes, we thus specify with "--meta". Fina
 What you'll see (~6min wait time):
 1) "Finding ORFs": A program called prodigal is predicting proteins from open reading frames in the MGs.
 2) HMMs are being used to identified key Fe-cycling homologues in the MGs.
--Done!
+-Done!<br />
+
+
+**II. Fe-cycling in Genomes**<br />
+
+Similarly: <br />
+
+```{!}
+MagicLamp.py FeGenie -bin_dir test_dataset/ -bin_ext fna -out Genomes_FeGenie_out
+```
+Note that a few things have change in the structure of this command: <br />
+- We have changed the directory where we are telling MagicLamp to direct FeGenie <br />
+- The extension or suffix on the file is now fna (even though both file types were still fasta) <br />
+- The name of the directory where we will find results reflect that these will be results from our FeGenie genome run <br />
+- The "--meta" flag has been omitted (the flags works to tell prodigal that it is dealing with MGs rather than Genomes, thus not needed here!)<br />
+
+
 
 
 
