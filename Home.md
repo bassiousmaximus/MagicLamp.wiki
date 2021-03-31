@@ -59,6 +59,7 @@ Before moving on, let's upload more data!:<br />
 I've made the following marine metagenomes public 🌊  🧬 :<br />
 
 Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df<br />
+Arabian Sea Sediment MG: https://figshare.com/s/4cc376b99a446857432d
 Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe<br />
 Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17<br />
 Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32<br />
