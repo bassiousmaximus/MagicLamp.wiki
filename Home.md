@@ -228,9 +228,12 @@ Interesting... do these results make sense for **sediment** metagenomes? - Let's
 You may work on any dataset presented in class already:
 <br><br>
 
-```{!, cache=TRUE}
-ls
-```
+From above: 
+Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df
+Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe
+Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17
+Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32
+Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0
 
 
 </pre>
