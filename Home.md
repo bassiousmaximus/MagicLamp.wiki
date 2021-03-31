@@ -81,7 +81,8 @@ Check to make sure that your MGs are indeed safe and sound in the new directory:
 cd MarineMGs/
 ls
 ```
-looks good! <br />
+Looks good! <br />
+
 Now that the files we plan on analyzing are in folders, let's get back to the home directory:  <br />
 
 ```{!}
