@@ -187,7 +187,7 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 **Let's explore the results**: <br />
 1) Download the FeGenie-heatmap-data.csv found in the Genomes_FeGenie_out directory. 
 2) Note: Name your download Genome_FeGenie-heatmap-data.csv or something that will let you differentiate that file from the MGs FeGenie-heatmap-data.csv file when downloaded to your computer. 
-3) open it in excel. 
+3) Open it in excel, go to **conditional formatting** (see icon below) and set up a color scheme of your choice.
 
 
 <img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">   <br />
