@@ -105,8 +105,9 @@ The following command will run FeGenie on our newly uploaded marine MGs: <br />
 ```{!}
 MagicLamp.py FeGenie -bin_dir MarineMGs/ -bin_ext fasta --meta -out MGs_FeGenie_out
 ```
-Let's break down the command line structure:
-MagicLamp.py is the "wrapper" for various "Genies". Here we use MagicLamp to run FeGenie specifically. 
+Let's break down the command line structure:<br />
+MagicLamp.py is the "wrapper" for various "Genies". <br />
+Here we use MagicLamp to run FeGenie specifically. <br />
 We tell MagicLamp to tell FeGenie that what we need analyzed (MGs) is stored in a directory called MarineMGs as files that end with ".fasta".
 These are not genomes, they are metagenomes, we thus specify with "--meta". Finally, we would like our results written to a new directory called MGs_FeGenie_out.
 
