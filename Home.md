@@ -152,8 +152,33 @@ Note: wait time 2 mins.<br />
 ```{!}
 MagicLamp.py Lucifer -bin_dir test_dataset/ -bin_ext fna -out Genomes_Lucifer_out
 ```
+<br />
 
-**Congrats!!!: You have used AI/MachineLearning to analyze an extensive collection of biological data!** 💻 🧬 🤓 
+**Congrats!!!: You have used AI/MachineLearning to analyze an extensive collection of biological data!** 💻 🧬 🤓 <br />
+
+Our results are stored in the following directories:<br />
+Genomes_FeGenie_out<br />
+Genomes_Lucifer_out<br />
+MGs_FeGenie_out<br />
+MGs_Lucifer_out<br />
+
+Lets peak into Genomes_FeGenie_out: <br />
+
+```{!}
+cd Genomes_FeGenie_out
+ls
+```
+The hardcore stats behind every HMM result here are found in the HMM_results directory.<br />
+However, those results are a bit beyond the scope of this class... We will focus on the following summary.csv files: <br />
+
+FeGenie-geneSummary.csv<br />
+FeGenie-heatmap-data.csv<br />
+
+FeGenie-geneSummary.csv: Contains information on each protein in our genomes identified as homologous to Fe-cycling genes, specifying the i) gene categories, ii) genomes where it is found, iii) location within that genome, and iv) AA sequence. <br />
+
+FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv summary of the results which may be downloaded and visualized in excel as a heatmap!. 
+
+
 
 
 
