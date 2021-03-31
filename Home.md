@@ -153,7 +153,7 @@ Note: wait time 2 mins.<br />
 MagicLamp.py Lucifer -bin_dir test_dataset/ -bin_ext fna -out Genomes_Lucifer_out
 ```
 
-**Congrats!!!: You have used AI/MachineLearning to analyze an extensive collection of biological data! 💻 🧬 🤓 **
+**Congrats!!!: You have used AI/MachineLearning to analyze an extensive collection of biological data!** 💻 🧬 🤓 
 
 
 
