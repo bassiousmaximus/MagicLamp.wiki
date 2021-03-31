@@ -195,9 +195,10 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 
 Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 
-<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/ScreenMGLucifer.png"> 
+<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/ScreenMGLucifer.png"> <br />
 
 
+Interesting... do these results make sense for **sediment** metagenomes? - Let's think about it a bit...<br />
 
 
 
