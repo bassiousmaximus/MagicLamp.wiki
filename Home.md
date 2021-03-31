@@ -223,9 +223,9 @@ Interesting... do these results make sense for **sediment** metagenomes? - Let's
 
 
 <details>
-<summary> Consolidaded package of HMM for metabolisms interest </summary>
+<summary> Expectations, data availability, resources </summary>
 <br>
-Once in MagicLamp, let' start by having a look around the home directory: 
+You may work on any dataset presented in class already:
 <br><br>
 
 ```{!, cache=TRUE}
