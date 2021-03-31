@@ -88,6 +88,40 @@ Now that the files we plan on analyzing are in folders, let's get back to the ho
 cd
 ```
 
+**Moving on to some specialized analyses**: <br />
+
+```{!}
+MagicLamp.py
+```
+
+Typing in **MagicLamp.py** lets us see the many "Genies" available to investigate our data!<br />
+
+Today, we will investigate Fe (FeGenie) and Light (Lucifer) cycling/activity potential in our MGs and Genomes as follows: <br />
+
+**Fe-cycling in MGs**<br />
+The following command will run FeGenie on our newly uploaded marine MGs: <br />
+
+```{!}
+MagicLamp.py FeGenie -bin_dir MarineMGs/ -bin_ext fasta --meta -out MGs_FeGenie_out
+```
+Let's break down the command line structure:
+MagicLamp.py is the "wrapper" for various "Genies". Here we use MagicLamp to run FeGenie specifically. 
+We tell MagicLamp to tell FeGenie that what we need analyzed (MGs) is stored in a directory called MarineMGs as files that end with ".fasta".
+These are not genomes, they are metagenomes, we thus specify with "--meta". Finally, we would like our results written to a new directory called MGs_FeGenie_out.
+
+What you'll see (~6min wait time):
+1) "Finding ORFs": A program called prodigal is predicting proteins from open reading frames in the MGs.
+2) HMMs are being used to identified key Fe-cycling homologues in the MGs.
+-Done!
+
+
+
+
+
+
+
+
+
 
 # Important points here!: <br />
 
