@@ -39,7 +39,7 @@ Once in MagicLamp, let' start by having a look around the home directory:
 ls
 ```
 
-Here we see two other directories labeled MagicCave and test_dataset <br />
+Here we see two other directories labeled **MagicCave** and **test_dataset** <br />
 
 Take a minute to explore those two directories and let's talk about what we find there... <br />
 Play around with the cd, cd .., ls, and ls -lht commands! For example: <br />
