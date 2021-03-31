@@ -201,15 +201,14 @@ Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 
 
 
-# Important points here!: <br />
+# Takehomes!: <br />
 
-1) Every "metagenome file" here is actually predicted proteins from the metagenome rather than genes. <br />
+1) Machine Learning algorithms can help assign protein family membership to proteins sources from large biologically collections. <br />
 
-The sole exception is the MAG file: Alpha_MAG_56.fasta. (why you ask?: I didn't know how much data I could pre-load to binder, that is, adding the nucleotide fasta (largest files) and  amino acid fasta eats up storage space quickly!). Just know that for every AA file there is also a nucleic acid file from which the proteins were predicted!<br />
+2) This is about as close as we can get to assessing function from a genetic perspective <br />
 
-2) Predicted protein files (.faa) are the input for KEGG annotation using a KOALA (examples coming up!). <br />
+3)  The "geneis" facilitate massively-parallel analyses that are more nuanced than "pathway-level detection" using KEGG, while being faster and self-contained (in MagicLamp). <br />
 
-**Now, for the MAG nucleotide file (Alpha_MAG_56.fasta), we will generate the AA file (.faa) and get annotations using KEGG Ghost Koala from scratch!** <br />
 
 # BIG PICTURE HERE: The annotation files for each metagenome (.txt files) are what we need to run KEGGdecoder!!!! <br />
 
