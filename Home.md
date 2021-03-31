@@ -191,10 +191,11 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 
 
 <img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">   <br />
+**Here, we see that *Pseudomonas* sp. and *Rhodopseudomonas* sp. have the genetic potential for siderophore synthesis and transport! This genotype, when when manifested in the phenotype, makes *Pseudomonas* sp. and relatives notorious Fe thieves! 
 
 Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 
-<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png"> 
+<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/ScreenMGLucifer.png"> 
 
 
 
@@ -210,18 +211,9 @@ Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 3)  The "geneis" facilitate massively-parallel analyses that are more nuanced than "pathway-level detection" using KEGG, while being faster and self-contained (in MagicLamp). <br />
 
 
-# BIG PICTURE HERE: The annotation files for each metagenome (.txt files) are what we need to run KEGGdecoder!!!! <br />
 
 
-# Takehome points: <br />
-To annotate a genome/MG/MT and eventually predict metabolic pathways with KEGG decoder you will need to: <br />
-i) Take the DNA file (.fasta) and predict proteins using prodigal/prokka <br />
-ii) Take the predicted AA file (.faa) and submit it to KEGG Koala <br />
-iii) Get the Koala annotations (.txt) and use as input for KEGG decoder <br />
-iv) Get a cool KEGG decoder pathway completion heat map and enjoy! 🤓 
 
-</pre>
-</details>
 
 
 
