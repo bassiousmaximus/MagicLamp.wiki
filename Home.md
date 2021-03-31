@@ -254,7 +254,7 @@ THE MOST PARSIMONIOUS OPTION IS TO: work on any dataset presented in class alrea
 ALTERNATIVELY: We should discuss your project idea and potential data sources NOW! 😅 
 <br><br>
 
-From above: <br />
+**From above:** <br />
 Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df<br />
 Indian Ocean Water MG: https://figshare.com/s/c715be4e2afeaf2cbcff<br />
 Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe<br />
@@ -262,7 +262,7 @@ Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17<br /
 Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32<br />
 Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0<br />
 
-MAGs, MGs, and MTs found in the KEGG decoder binder:<br />
+**MAGs, MGs, and MTs found in the KEGG decoder binder:**<br />
 binder link: https://github.com/bassiousmaximus/bvcn-binder-kegg-koala/wiki <br />
 
 [/home/jovyan/GCBS_data/KEGGdecoData]$ ls<br />
@@ -278,13 +278,14 @@ SpongeMT.koala.txt<br />
 ArabianSea_subMG.koala.txt  <br />
 HumanGutMG.Koala.txt    <br />
 Pacific_subMG.koala.txt  <br />
-SpongeMT_sub.faa<br />
-ChickenGutMG.faa   <br />         
-MedSea_subMG.faa      <br />  
+SpongeMT_sub.faa <br />
+ChickenGutMG.faa<br />         
+MedSea_subMG.faa<br />  
+
 SpongeMG.koala.txt<br />
 
 
-Known and Unknown MAGs and Genomes in the GToTree binder:<br />
+**Known and Unknown MAGs and Genomes in the GToTree binder:**<br />
 https://github.com/bassiousmaximus/bvcn-binder-gtotree/wiki <br />
 
 [/home/jovyan/Phylogenomics/Known_Genomes]$ ls<br />
@@ -303,7 +304,7 @@ Firmi_ASM1523859v1.fasta<br />
 Alpha_bin95.fasta  <br />
 Chloro_bin125.fasta   <br />
 Chloro_bin22.fasta   <br />
-fasta_names.txt   <br />  
+fasta_names.txt<br />  
 Firmi_ASM2120v1.fasta<br />
 
 
@@ -311,7 +312,7 @@ Firmi_ASM2120v1.fasta<br />
 Unknown1.fasta  <br />
 Unknown2.fasta  <br />
 Unknown3.fasta  <br />
-Unknown4.fasta<br />  
+Unknown4.fasta<br />
 Unknown5.fasta<br />
 
 
