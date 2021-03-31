@@ -225,16 +225,59 @@ Interesting... do these results make sense for **sediment** metagenomes? - Let's
 <details>
 <summary> Expectations, data availability, resources </summary>
 <br>
-You may work on any dataset presented in class already:
+
+** I will grade the written report as follows: **<br />
+
+Getting and describing your data (metagenomes, genomes, metatranscriptomes) ~30%.<br />
+Summarizing input data stats and analyses tools of your choice ~30%.<br />
+Interpreting results in biological context ~30%.<br />
+Originality/Effort/Writing Quality ~10%.<br />
+Total assignment points: 100%.<br />
+
+With the same length restrictions as Dr. Li. 
+
+**-Ask me anything about this now! Note that I may not be available the night before 😄 **
+
+Regarding where to get data: <br />
+I've had one-on-one discussions with the majority of you during the break- Thank you 👍🏽  <br />
+
+IF YOU STILL DO NOT HAVE A DATASET TO WORK WITH: <br />
+
+- NOTE: I don't want getting the data to be part of the stress (ie: growth!), I want you to focus on using our terminal-based tools and scientific interpretation! <br />
+
+
+
+THE MOST PARSIMONIOUS OPTION IS TO: work on any dataset presented in class already (see below):
+
+ALTERNATIVELY: We should discuss your project idea and potential data sources NOW! 😅 
 <br><br>
 
-From above: 
-Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df
-Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe
-Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17
-Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32
-Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0
+From above: <br />
+Arctic Sediment MG: https://figshare.com/s/0a2d466242c0661395df<br />
+Adriatic Sediment MG: https://figshare.com/s/fffb629d461fe2c65efe<br />
+Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17<br />
+Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32<br />
+Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0<br />
 
+MAGs, MGs, and MTs found in the KEGG decoder binder:<br />
+binder link: https://github.com/bassiousmaximus/bvcn-binder-kegg-koala/wiki <br />
+
+[/home/jovyan/GCBS_data/KEGGdecoData]$ ls
+Alpha_MAG_56.fasta          ChickenGutMG.Koala.txt  MedSea_subMG.koala.txt   SpongeMG_sub.faa
+ArabianSea_subMG.faa        HumanGutMG.faa          Pacific_subMG.faa        SpongeMT.koala.txt
+ArabianSea_subMG.koala.txt  HumanGutMG.Koala.txt    Pacific_subMG.koala.txt  SpongeMT_sub.faa
+ChickenGutMG.faa            MedSea_subMG.faa        SpongeMG.koala.txt
+
+Known and Unknown MAGs and Genomes in the GToTree binder:<br />
+https://github.com/bassiousmaximus/bvcn-binder-gtotree/wiki <br />
+
+[/home/jovyan/Phylogenomics/Known_Genomes]$ ls
+Alpha_bin56.fasta  Bacteroi_bin19.fasta  Chloro_bin127.fasta  Chloro_bin90.fasta  Firmi_ASM1328v1.fasta     Firmi_ASM305834v1.fasta
+Alpha_bin65.fasta  Bacteroi_bin59.fasta  Chloro_bin16.fasta   fasta_names2.txt    Firmi_ASM1523859v1.fasta
+Alpha_bin95.fasta  Chloro_bin125.fasta   Chloro_bin22.fasta   fasta_names.txt     Firmi_ASM2120v1.fasta
+
+[/home/jovyan/Phylogenomics/Unknowns_Genomes]$ ls
+Unknown1.fasta  Unknown2.fasta  Unknown3.fasta  Unknown4.fasta  Unknown5.fasta
 
 </pre>
 </details>
