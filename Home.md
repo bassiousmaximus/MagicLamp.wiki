@@ -189,7 +189,7 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 3) Open it in excel, go to **conditional formatting** (see icon below) and set up a color scheme of your choice.
 
 
-<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">   <br />
+<img align="center" width="400" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">   <br />
 
 Here, we see that *Pseudomona*s sp. and *Rhodopseudomonas* sp. have the genetic potential for siderophore synthesis and transport! This genotype, when when manifested in the phenotype, makes *Pseudomonas* sp. and relatives **notorious Fe thieves!**
 
