@@ -65,11 +65,11 @@ Juan de Fuca Crustal Fluids MG: https://figshare.com/s/9bc655d956cc1e7f2e17<br /
 Eastern Pacific Waters MG: https://figshare.com/s/693834794ec769076f32<br />
 Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0<br />
 
-Next, we will upload the first three MGs to our binder and place them all in a single directory called MarineMGs as follows:<br />
-1) Rather than clicking on the hyperlink direclty, copy and paste the http for each one of the first three MGs (Arctic, Adriatic, JDF) to separate tabs in your current browser window. <br />
+Next, we will upload the first two MGs to our binder and place them all in a single directory called MarineMGs as follows:<br />
+1) Rather than clicking on the hyperlink direclty, copy and paste the http for each one of the first three MGs (Arctic and Adriatic) to separate tabs in your current browser window. <br />
 2) Download each file to your computer. <br />
-3) Upload these three files from your computer to your binder by using the "up arrow" icon the top left of the binder terminal..<br />
-4) once all three files make it to you binder do as follows: <br />
+3) Upload these two files from your computer to your binder by using the "up arrow" icon the top left of the binder terminal..<br />
+4) Once all three files make it to you binder do as follows: <br />
 
 ```{!}
 mkdir MarineMGs
@@ -82,7 +82,7 @@ cd MarineMGs/
 ls
 ```
 looks good! <br />
-Now that the files we plan on analyzing are in folders, lets' get back to the home directory:  <br />
+Now that the files we plan on analyzing are in folders, let's get back to the home directory:  <br />
 
 ```{!}
 cd
