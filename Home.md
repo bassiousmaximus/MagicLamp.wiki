@@ -75,9 +75,18 @@ Next, we will upload the first three MGs to our binder and place them all in a s
 mkdir MarineMGs
 mv *.fasta MarineMGs
 ```
+Check to make sure that your MGs are indeed safe and sound in the new directory:
 
+```{!}
+cd MarineMGs/
+ls
+```
+looks good! <br />
+Lets' get back to the home directory:  <br />
 
-
+```{!}
+cd
+```
 
 
 # Important points here!: <br />
