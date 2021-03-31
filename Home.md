@@ -123,6 +123,7 @@ What you'll see (~6min wait time):
 **II. Fe-cycling in Genomes**<br />
 
 Similarly: <br />
+Note: wait time 4 mins.<br />
 
 ```{!}
 MagicLamp.py FeGenie -bin_dir test_dataset/ -bin_ext fna -out Genomes_FeGenie_out
@@ -134,8 +135,23 @@ Note that a few things have change in the structure of this command: <br />
 - The "--meta" flag has been omitted (the flags works to tell prodigal that it is dealing with MGs rather than Genomes, thus not needed here!)<br />
 
 
+**III. Light functions in Metagenomes**<br />
 
+Similarly: <br />
+Note: wait time 4 mins.<br />
 
+```{!}
+MagicLamp.py Lucifer -bin_dir MarineMGs/ -bin_ext fasta --meta -out MGs_Lucifer_out
+```
+
+**IV. Light functions in Genomes**<br />
+
+Similarly: <br />
+Note: wait time 2 mins.<br />
+
+```{!}
+MagicLamp.py Lucifer -bin_dir test_dataset/ -bin_ext fna -out Genomes_Lucifer_out
+```
 
 
 
