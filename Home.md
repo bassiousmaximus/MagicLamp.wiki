@@ -226,7 +226,7 @@ Interesting... do these results make sense for **sediment** metagenomes? - Let's
 <summary> Expectations, data availability, resources </summary>
 <br>
 
-** I will grade the written report as follows: **<br />
+**I will grade the written report as follows:**<br />
 
 Getting and describing your data (metagenomes, genomes, metatranscriptomes) ~30%.<br />
 Summarizing input data stats and analyses tools of your choice ~30%.<br />
@@ -236,7 +236,7 @@ Total assignment points: 100%.<br />
 
 With the same length restrictions as Dr. Li. 
 
-**-Ask me anything about this now! Note that I may not be available the night before 😄 **
+**Ask me anything about this now! Note that I may not be available the night before** 😄 
 
 Regarding where to get data: <br />
 I've had one-on-one discussions with the majority of you during the break- Thank you 👍🏽  <br />
