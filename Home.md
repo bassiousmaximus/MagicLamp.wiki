@@ -82,7 +82,7 @@ cd MarineMGs/
 ls
 ```
 looks good! <br />
-Lets' get back to the home directory:  <br />
+Now that the files we plan on analyzing are in folders, lets' get back to the home directory:  <br />
 
 ```{!}
 cd
