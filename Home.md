@@ -197,10 +197,10 @@ Here, we see that *Pseudomona*s sp. and *Rhodopseudomonas* sp. have the genetic 
 
 Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 
-<img align="center" height="400" src="https://github.com/bassiousmaximus/images/blob/main/ScreenMGLucifer.png"> <br />
+<img align="center" height="400" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-31%20at%2011.59.25%20AM.png"> <br />
 
 
-Interesting... do these results make sense for **sediment** metagenomes? - Let's think about it a bit...<br />
+- Let's think about these results for a bit...<br />
 
 
 
