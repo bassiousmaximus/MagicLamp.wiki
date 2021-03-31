@@ -262,22 +262,27 @@ Indian Coastal Sediment MG: https://figshare.com/s/fe52bfcd15d0d02cb9b0<br />
 MAGs, MGs, and MTs found in the KEGG decoder binder:<br />
 binder link: https://github.com/bassiousmaximus/bvcn-binder-kegg-koala/wiki <br />
 
-[/home/jovyan/GCBS_data/KEGGdecoData]$ ls
-Alpha_MAG_56.fasta          ChickenGutMG.Koala.txt  MedSea_subMG.koala.txt   SpongeMG_sub.faa
-ArabianSea_subMG.faa        HumanGutMG.faa          Pacific_subMG.faa        SpongeMT.koala.txt
-ArabianSea_subMG.koala.txt  HumanGutMG.Koala.txt    Pacific_subMG.koala.txt  SpongeMT_sub.faa
-ChickenGutMG.faa            MedSea_subMG.faa        SpongeMG.koala.txt
+[/home/jovyan/GCBS_data/KEGGdecoData]$ ls<br />
+
+Alpha_MAG_56.fasta          ChickenGutMG.Koala.txt  MedSea_subMG.koala.txt   SpongeMG_sub.faa<br />
+ArabianSea_subMG.faa        HumanGutMG.faa          Pacific_subMG.faa        SpongeMT.koala.txt<br />
+ArabianSea_subMG.koala.txt  HumanGutMG.Koala.txt    Pacific_subMG.koala.txt  SpongeMT_sub.faa<br />
+ChickenGutMG.faa            MedSea_subMG.faa        SpongeMG.koala.txt<br />
+
 
 Known and Unknown MAGs and Genomes in the GToTree binder:<br />
 https://github.com/bassiousmaximus/bvcn-binder-gtotree/wiki <br />
 
-[/home/jovyan/Phylogenomics/Known_Genomes]$ ls
-Alpha_bin56.fasta  Bacteroi_bin19.fasta  Chloro_bin127.fasta  Chloro_bin90.fasta  Firmi_ASM1328v1.fasta     Firmi_ASM305834v1.fasta
-Alpha_bin65.fasta  Bacteroi_bin59.fasta  Chloro_bin16.fasta   fasta_names2.txt    Firmi_ASM1523859v1.fasta
-Alpha_bin95.fasta  Chloro_bin125.fasta   Chloro_bin22.fasta   fasta_names.txt     Firmi_ASM2120v1.fasta
+[/home/jovyan/Phylogenomics/Known_Genomes]$ ls<br />
 
-[/home/jovyan/Phylogenomics/Unknowns_Genomes]$ ls
-Unknown1.fasta  Unknown2.fasta  Unknown3.fasta  Unknown4.fasta  Unknown5.fasta
+Alpha_bin56.fasta  Bacteroi_bin19.fasta  Chloro_bin127.fasta  Chloro_bin90.fasta  Firmi_ASM1328v1.fasta     Firmi_ASM305834v1.fasta<br />
+Alpha_bin65.fasta  Bacteroi_bin59.fasta  Chloro_bin16.fasta   fasta_names2.txt    Firmi_ASM1523859v1.fasta<br />
+Alpha_bin95.fasta  Chloro_bin125.fasta   Chloro_bin22.fasta   fasta_names.txt     Firmi_ASM2120v1.fasta<br />
+
+
+[/home/jovyan/Phylogenomics/Unknowns_Genomes]$ ls<br />
+Unknown1.fasta  Unknown2.fasta  Unknown3.fasta  Unknown4.fasta  Unknown5.fasta<br />
+
 
 </pre>
 </details>
