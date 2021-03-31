@@ -264,10 +264,21 @@ binder link: https://github.com/bassiousmaximus/bvcn-binder-kegg-koala/wiki <br 
 
 [/home/jovyan/GCBS_data/KEGGdecoData]$ ls<br />
 
-Alpha_MAG_56.fasta          ChickenGutMG.Koala.txt  MedSea_subMG.koala.txt   SpongeMG_sub.faa<br />
-ArabianSea_subMG.faa        HumanGutMG.faa          Pacific_subMG.faa        SpongeMT.koala.txt<br />
-ArabianSea_subMG.koala.txt  HumanGutMG.Koala.txt    Pacific_subMG.koala.txt  SpongeMT_sub.faa<br />
-ChickenGutMG.faa            MedSea_subMG.faa        SpongeMG.koala.txt<br />
+Alpha_MAG_56.fasta          <br />
+ChickenGutMG.Koala.txt  <br />
+MedSea_subMG.koala.txt   <br />
+SpongeMG_sub.faa<br />
+ArabianSea_subMG.faa        <br />
+HumanGutMG.faa          <br />
+Pacific_subMG.faa        <br />
+SpongeMT.koala.txt<br />
+ArabianSea_subMG.koala.txt  <br />
+HumanGutMG.Koala.txt    <br />
+Pacific_subMG.koala.txt  <br />
+SpongeMT_sub.faa<br />
+ChickenGutMG.faa   <br />         
+MedSea_subMG.faa      <br />  
+SpongeMG.koala.txt<br />
 
 
 Known and Unknown MAGs and Genomes in the GToTree binder:<br />
@@ -275,13 +286,30 @@ https://github.com/bassiousmaximus/bvcn-binder-gtotree/wiki <br />
 
 [/home/jovyan/Phylogenomics/Known_Genomes]$ ls<br />
 
-Alpha_bin56.fasta  Bacteroi_bin19.fasta  Chloro_bin127.fasta  Chloro_bin90.fasta  Firmi_ASM1328v1.fasta     Firmi_ASM305834v1.fasta<br />
-Alpha_bin65.fasta  Bacteroi_bin59.fasta  Chloro_bin16.fasta   fasta_names2.txt    Firmi_ASM1523859v1.fasta<br />
-Alpha_bin95.fasta  Chloro_bin125.fasta   Chloro_bin22.fasta   fasta_names.txt     Firmi_ASM2120v1.fasta<br />
+Alpha_bin56.fasta  <br />
+Bacteroi_bin19.fasta  <br />
+Chloro_bin127.fasta  <br />
+Chloro_bin90.fasta  <br />
+Firmi_ASM1328v1.fasta    <br /> 
+Firmi_ASM305834v1.fasta<br />
+Alpha_bin65.fasta  <br />
+Bacteroi_bin59.fasta  <br />
+Chloro_bin16.fasta   <br />
+fasta_names2.txt    <br />
+Firmi_ASM1523859v1.fasta<br />
+Alpha_bin95.fasta  <br />
+Chloro_bin125.fasta   <br />
+Chloro_bin22.fasta   <br />
+fasta_names.txt   <br />  
+Firmi_ASM2120v1.fasta<br />
 
 
 [/home/jovyan/Phylogenomics/Unknowns_Genomes]$ ls<br />
-Unknown1.fasta  Unknown2.fasta  Unknown3.fasta  Unknown4.fasta  Unknown5.fasta<br />
+Unknown1.fasta  <br />
+Unknown2.fasta  <br />
+Unknown3.fasta  <br />
+Unknown4.fasta<br />  
+Unknown5.fasta<br />
 
 
 </pre>
