@@ -32,19 +32,24 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 <details>
 <summary> Consolidaded package of HMM for metabolisms interest </summary>
 <br>
-Once in your home directory, change directories to /GCBS_data and list the files as follows: 
+Once in MagicLamp, let' start by having a look around the home directory: 
 <br><br>
 
-to enter the directory, type the following command.
 ```{!, cache=TRUE}
 ls
-cd GCBS_data/
-ls
+
+
 ```
 
-Here you should have the following items: KEGGdecoData,  seq_length.py, summary_stats.sh. <br />
-One is a directory and two are "scripts" or files containing executable code. <br />
-The code in seq_length.py and summary_stats.sh, is written in the python and shell languages, respectively. <br />
+Here we see two other directories labeled MagicCave and test_dataset <br />
+Take a minute to explore those two directories and let's talk about what we find there... <br />
+Play around with the cd, cd .., ls, and ls -lht commands !<br />
+
+```{!}
+cd /home/jovyan/MagicCave
+cd
+cd /home/jovyan/test_dataset
+```
 
 For now let's ignore the executables (programs) and change directories into the KEGGdecoData directory and list the contents as follows: <br />
 
