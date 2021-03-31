@@ -191,7 +191,8 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 
 
 <img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">   <br />
-**Here, we see that *Pseudomonas* sp. and *Rhodopseudomonas* sp. have the genetic potential for siderophore synthesis and transport! This genotype, when when manifested in the phenotype, makes *Pseudomonas* sp. and relatives notorious Fe thieves! 
+
+Here, we see that *Pseudomona*s sp. and *Rhodopseudomonas* sp. have the genetic potential for siderophore synthesis and transport! This genotype, when when manifested in the phenotype, makes *Pseudomonas* sp. and relatives **notorious Fe thieves!**
 
 Similarly download Lucifer results on the MGs and make a heatmap on excel:<br />
 
