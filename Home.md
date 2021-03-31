@@ -49,6 +49,22 @@ cd /home/jovyan/MagicCave
 cd
 cd /home/jovyan/test_dataset
 ```
+We see that the MagicCave folders stores all the genies and hmm in directories accordingly labeled!<br />
+The test_dataset directory contains the following six genomes: <br />
+-rw-r--r-- 1 jovyan jovyan 2.8M May 12  2020 Mariprofundus_ferrooxydans_PV-1.fna<br />
+-rw-r--r-- 1 jovyan jovyan 6.6M May 12  2020 Pseudomonas_aeruginosa_PA01.fna<br />
+-rw-r--r-- 1 jovyan jovyan 5.6M May 12  2020 Rhodopseudomonas_palustris_TIE-1.fna<br />
+-rw-r--r-- 1 jovyan jovyan 5.0M May 12  2020 Shewanella_oneidensis_MR-1.fna<br />
+-rw-r--r-- 1 jovyan jovyan 2.3M May 12  2020 Desulforudis_audaxviator_MP104C.fna<br />
+-rw-r--r-- 1 jovyan jovyan 4.8M May 12  2020 Magnetospirillum_magneticum_AMB-1.fna<br />
+
+
+
+
+
+
+
+
 
 # Important points here!: <br />
 
