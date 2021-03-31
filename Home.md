@@ -190,7 +190,7 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 3) open it in excel. 
 
 
-<img align="center" width="1200" heigth="1000" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">  
+<img align="center" width="900" src="https://github.com/bassiousmaximus/images/blob/main/Screen%20Shot%202021-03-30%20at%208.52.08%20PM.png">  
 
 
 
