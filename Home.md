@@ -29,7 +29,7 @@ Just click the launch/binder icon and enter a fully-functional UNIX working envi
 
 
 <details>
-<summary> Consolidaded package of HMM for metabolisms interest </summary>
+<summary> Consolidaded package of pHMMs for metabolisms or activities of interest </summary>
 <br>
 Once in MagicLamp, let' start by having a look around the home directory: 
 <br><br>
