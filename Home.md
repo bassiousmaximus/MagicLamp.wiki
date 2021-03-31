@@ -182,6 +182,11 @@ FeGenie-heatmap-data.csv: More importantly for us, this file contains a .csv sum
 
 
 
+**Let's explore the results**: <br />
+1) Download the FeGenie-heatmap-data.csv found in the Genomes_FeGenie_out directory. 
+2) Note: Name your download Genome_FeGenie-heatmap-data.csv or something that will let you differentiate that file from the MGs FeGenie-heatmap-data.csv file when downloaded to your computer. 
+3) open it in excel. 
+
 
 
 
